@@ -1,1 +1,1 @@
-<img src="./bio.svg" alt="I'm from Texas." height="15" />
+<img src="./bio.svg" alt="I'm from Texas." height="16" />
